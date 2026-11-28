@@ -1,0 +1,66 @@
+{
+  "_instructions": {
+    "note": "Standard JSON does not support // comments. Keep this _instructions block as a reference; the app only reads the 'projects' array.",
+    "orderingRule": "NEWEST FIRST: Always append your newest project to the BOTTOM of the 'projects' array. The site automatically reverses the array so the last added item appears first.",
+    "fieldOrder": [
+      "1. id (string, required): Unique identifier such as 'proj-03'",
+      "2. category (string, required): Project category key for filtering & card border color: 'web' | 'desktop' | 'cybersecurity' | 'ai'",
+      "3. title (object { en, ar } or string, required): Project title",
+      "4. description (object { en, ar } or string, required): Concise project summary",
+      "5. image (string, required): Path to project image inside public/ (e.g., '/images/projects/my-app.png') or a full https:// URL",
+      "6. tags (string[], optional): Technology badges (e.g., ['React', 'Tailwind'])",
+      "7. githubUrl (string, REQUIRED): Full link to the GitHub repository",
+      "8. liveUrl (string | null, OPTIONAL): Full link to the deployed live website. Leave empty '' or null if there is no live demo — the card button layout adapts automatically."
+    ]
+  },
+  "projects": [
+    {
+      "id": "proj-01",
+      "category": "web",
+      "title": {
+        "en": "ATHAR — Quote Platform",
+        "ar": "أثر — منصة إقتباس"
+      },
+      "description": {
+        "en": "A bilingual literary platform designed for discovering, sharing, and managing quotes. ATHAR offers quote exploration and search, personal publishing, favorites, daily quotes, author profiles, and an immersive Zen reading mode, with full Arabic RTL and English LTR support.",
+        "ar": "منصة أدبية تفاعلية تجمع الاقتباسات والمؤلفين في تجربة قراءة أنيقة، تتيح استكشاف الاقتباسات والبحث عنها، ونشر الاقتباسات الشخصية وحفظ المفضلة واكتشاف اقتباس اليوم، مع وضع Zen وتجربة ثنائية اللغة."
+      },
+      "image": "/images/projects/Athar-project.png",
+      "tags": [
+        "Laravel",
+        "PHP",
+        "Blade",
+        "Tailwind",
+        "CSS",
+        "JavaScript",
+        "PostgreSQL",
+        "SQLite"
+      ],
+      "githubUrl": "https://github.com/fayez-alamiri/Athar",
+      "liveUrl": "https://athar-mrks.onrender.com/?q=&sort=popular"
+    },
+    {
+      "id": "proj-02",
+      "category": "desktop",
+      "title": {
+        "en": "UQU Student Management System",
+        "ar": "نظام إدارة الطلاب"
+      },
+      "description": {
+        "en": "A collaborative university project developed for the Advanced Programming course at Umm Al-Qura University. UQU System is a JavaFX desktop application for managing student records, course grades, academic performance, and summary reports, featuring student registration, grade entry, searchable records, and GPA calculations.",
+        "ar": "تطبيق مكتبي لإدارة السجلات الأكاديمية للطلاب، طُوّر ضمن مشروع جماعي لمقرر البرمجة المتقدمة في جامعة أم القرى. يوفر النظام إدارة بيانات الطلاب، وإدخال الدرجات وربطها بالمقررات والفصول الدراسية، والبحث في السجلات، وحساب المعدلات والتقديرات، وعرض التقارير والإحصائيات الأكاديمية، من خلال واجهة رسومية مبنية باستخدام JavaFX."
+      },
+      "image": "/images/projects/UQU-system-project.jpg",
+      "tags": [
+        "Java",
+        "JavaFX",
+        "FXML",
+        "Maven",
+        "CSS",
+        "File I/O"
+      ],
+      "githubUrl": "https://github.com/fayez-alamiri/uqu-student-management-system",
+      "liveUrl": ""
+    }
+  ]
+}

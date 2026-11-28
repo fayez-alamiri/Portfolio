@@ -1,0 +1,121 @@
+@import "tailwindcss";
+@import url("https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Aref+Ruqaa:wght@400;700&family=Bodoni+Moda:opsz,wght@6..96,600;6..96,700;6..96,800&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Katibeh&family=Reem+Kufi+Fun:wght@500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap");
+
+/* Enable class-based dark mode switching for Tailwind CSS v4 */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Organized bilingual typography scale with decorative display & heading fonts + fallbacks */
+:root {
+  --font-display-en: "Bodoni Moda", "Playfair Display", Georgia, serif;
+  --font-display-ar: "Aref Ruqaa", "Katibeh", "Rakkas", serif;
+
+  --font-heading-en: "Syne", "Space Grotesk", "Avenir Next", sans-serif;
+  --font-heading-ar: "Amiri", "Reem Kufi Fun", "Aref Ruqaa", serif;
+
+  --font-body-en: "Space Grotesk", "Segoe UI", system-ui, sans-serif;
+  --font-body-ar: "IBM Plex Sans Arabic", "Tajawal", "Geeza Pro", sans-serif;
+
+  --font-mono: "JetBrains Mono", "SF Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+/* Brand color tokens */
+@theme {
+  --color-navy-950: #040b18;
+  --color-navy-900: #071329;
+  --color-navy-800: #0c1d3d;
+  --color-navy-700: #132c59;
+  --color-cyan-glow: #38bdf8;
+  --color-azure-glow: #0ea5e9;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-body-en);
+  }
+
+  html[lang="ar"] {
+    font-family: var(--font-body-ar);
+  }
+
+  body {
+    @apply bg-[#f2f7fc] text-[#0a192f] antialiased transition-colors duration-300 selection:bg-sky-500/30 selection:text-sky-950;
+  }
+
+  .dark body {
+    @apply bg-[#040b18] text-slate-100 selection:bg-sky-400/30 selection:text-sky-100;
+  }
+
+  /* Decorative display font for signature hero title */
+  .font-display {
+    font-family: var(--font-display-en);
+  }
+
+  html[lang="ar"] .font-display {
+    font-family: var(--font-display-ar);
+    letter-spacing: 0;
+    line-height: 1.35;
+    padding-bottom: 0.12em;
+  }
+
+  /* Distinctive geometric/artistic heading font for section & card titles */
+  .font-heading {
+    font-family: var(--font-heading-en);
+  }
+
+  html[lang="ar"] .font-heading {
+    font-family: var(--font-heading-ar);
+    letter-spacing: 0;
+  }
+}
+
+/* Subtle ambient background grid */
+.bg-hero-grid {
+  background-image:
+    linear-gradient(to right, rgba(14, 165, 233, 0.08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(14, 165, 233, 0.08) 1px, transparent 1px);
+  background-size: 44px 44px;
+}
+
+.dark .bg-hero-grid {
+  background-image:
+    linear-gradient(to right, rgba(56, 189, 248, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(56, 189, 248, 0.06) 1px, transparent 1px);
+}
+
+/* Gentle floating animation for the brand avatar */
+@keyframes float-slow {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+.animate-float-slow {
+  animation: float-slow 6s ease-in-out infinite;
+}
+
+/* Smooth deceleration curve for scroll-reveal sections */
+.reveal-transition {
+  transition-property: opacity, transform;
+  transition-duration: 700ms;
+  transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: opacity, transform;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-float-slow {
+    animation: none;
+  }
+  .reveal-transition {
+    transition: none;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}

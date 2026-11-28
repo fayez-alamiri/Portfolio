@@ -1,0 +1,76 @@
+{
+  "_comment": "English UI localization strings. All interface copy lives here except project card content (which comes directly from src/data/projects.json).",
+  "meta": {
+    "title": "Fayez Alamiri | Portfolio"
+  },
+  "nav": {
+    "brandName": "Fayez Alamiri",
+    "home": "Home",
+    "skills": "Skills",
+    "projects": "Projects",
+    "contact": "Contact",
+    "toggleThemeLight": "Switch to Light Mode",
+    "toggleThemeDark": "Switch to Dark Mode",
+    "toggleLang": "العربية",
+    "toggleLangAria": "Switch language to Arabic",
+    "openMenu": "Open navigation menu",
+    "closeMenu": "Close navigation menu"
+  },
+  "hero": {
+    "badge": "Available for Opportunities",
+    "greeting": "Hey there, I'm",
+    "name": "Fayez Alamiri",
+    "role": "Full-Stack Web Developer",
+    "bio": "Computer Science student and web developer focused on crafting fast, responsive web experiences with clean software architecture. I turn ideas into practical, reliable applications using modern JavaScript, React, and backend solutions.",
+    "primaryCta": "Explore Projects",
+    "downloadCv": "Download CV",
+    "secondaryCta": "Get in Touch",
+    "scrollHint": "Scroll to explore"
+  },
+  "skills": {
+    "eyebrow": "Tech Stack",
+    "title": "Skills"
+  },
+  "projects": {
+    "eyebrow": "Selected Projects",
+    "title": "Featured Projects",
+    "subtitle": "A collection of my latest software projects, automatically ordered from newest first.",
+    "githubButton": "GitHub",
+    "liveButton": "Live Site",
+    "emptyState": "No projects added yet. Add entries to src/data/projects.json to display them here.",
+    "emptyCategory": "No projects in this category yet.",
+    "countLabel": "Projects",
+    "categories": {
+      "all": "All",
+      "web": "Web",
+      "desktop": "Desktop",
+      "cybersecurity": "Cybersecurity",
+      "ai": "AI"
+    }
+  },
+  "contact": {
+    "eyebrow": "Want to Connect?",
+    "title": "Welcome! Here's How to Reach Me",
+    "subtitle": "You can reach out to me directly via email or through my social media accounts.",
+    "platformsTitle": "My Accounts & Platforms",
+    "platformsSubtitle": "Feel free to email me or connect through my platforms.",
+    "formTitle": "Send a Direct Message",
+    "emailLabel": "Your Email",
+    "emailPlaceholder": "name@example.com",
+    "messageLabel": "Your Message",
+    "messagePlaceholder": "Write whatever is on your mind here...",
+    "submitButton": "Send Message",
+    "sendingButton": "Sending...",
+    "successTitle": "Message sent successfully!",
+    "successBody": "Thank you for reaching out. I'll get back to you as soon as possible.",
+    "errorTitle": "Could not send your message",
+    "errorBody": "Something went wrong while submitting. Please try again or email me directly.",
+    "validationEmail": "Please enter a valid email address.",
+    "validationMessage": "Please write a message (at least 10 characters)."
+  },
+  "footer": {
+    "tagline": "Glad you stopped by my portfolio — I hope you enjoyed it!",
+    "rights": "All rights reserved.",
+    "backToTop": "Back to top"
+  }
+}

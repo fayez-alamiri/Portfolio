@@ -1,0 +1,38 @@
+{
+  "_instructions": {
+    "note": "Skills list rendered as pure icon tiles (no visible text labels) in SkillsSection.jsx.",
+    "supportedIcons": [
+      "html5",
+      "css3",
+      "javascript",
+      "react",
+      "tailwind",
+      "vite",
+      "nodejs",
+      "java",
+      "postgresql",
+      "mysql",
+      "git",
+      "github"
+    ],
+    "fieldOrder": [
+      "1. id (string, required): Unique key matching a supported icon name",
+      "2. name (string, required): Accessible aria-label & hover tooltip (not rendered as visible text)",
+      "3. icon (string, required): Key from supportedIcons above"
+    ]
+  },
+  "skills": [
+    { "id": "html5", "name": "HTML5", "icon": "html5" },
+    { "id": "css3", "name": "CSS3", "icon": "css3" },
+    { "id": "javascript", "name": "JavaScript", "icon": "javascript" },
+    { "id": "react", "name": "React", "icon": "react" },
+    { "id": "tailwind", "name": "Tailwind CSS", "icon": "tailwind" },
+    { "id": "vite", "name": "Vite", "icon": "vite" },
+    { "id": "nodejs", "name": "Node.js", "icon": "nodejs" },
+    { "id": "java", "name": "Java", "icon": "java" },
+    { "id": "postgresql", "name": "PostgreSQL", "icon": "postgresql" },
+    { "id": "mysql", "name": "MySQL", "icon": "mysql" },
+    { "id": "git", "name": "Git", "icon": "git" },
+    { "id": "github", "name": "GitHub", "icon": "github" }
+  ]
+}

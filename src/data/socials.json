@@ -1,0 +1,43 @@
+{
+  "_instructions": {
+    "note": "Social & contact platforms configuration. Add or edit platforms inside the 'platforms' array.",
+    "fieldOrder": [
+      "1. id (string, required): Unique key for React rendering",
+      "2. name (string, required): Display name of the platform",
+      "3. handle (string, required): Username or email label shown under the platform name",
+      "4. url (string, required): Full URL (use 'mailto:...' for direct email)",
+      "5. icon (string, required): Supported icon keys: 'email', 'linkedin', 'github', 'x'"
+    ]
+  },
+  "contactEmail": "fayez.h.alamiri@gmail.com",
+  "platforms": [
+    {
+      "id": "email",
+      "name": "Email",
+      "handle": "fayez.h.alamiri@gmail.com",
+      "url": "mailto:fayez.h.alamiri@gmail.com",
+      "icon": "email"
+    },
+    {
+      "id": "github",
+      "name": "GitHub",
+      "handle": "fayez-alamiri",
+      "url": "https://github.com/fayez-alamiri",
+      "icon": "github"
+    },
+    {
+      "id": "linkedin",
+      "name": "LinkedIn",
+      "handle": "Fayez Alamiri",
+      "url": "https://www.linkedin.com/in/fayez-alamiri-2961393aa",
+      "icon": "linkedin"
+    },
+    {
+      "id": "x",
+      "name": "X",
+      "handle": "fayezalamiri",
+      "url": "https://x.com/fayezalamiri?s=11",
+      "icon": "x"
+    }
+  ]
+}

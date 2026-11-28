@@ -1,0 +1,76 @@
+{
+  "_comment": "Arabic UI localization strings. All interface copy lives here except project card content (which comes directly from src/data/projects.json).",
+  "meta": {
+    "title": "فايز العامري | معرض الأعمال"
+  },
+  "nav": {
+    "brandName": "فايز العامري",
+    "home": "الرئيسية",
+    "skills": "المهارات",
+    "projects": "المشاريع",
+    "contact": "تواصل معي",
+    "toggleThemeLight": "التبديل إلى الوضع الفاتح",
+    "toggleThemeDark": "التبديل إلى الوضع الداكن",
+    "toggleLang": "EN",
+    "toggleLangAria": "التبديل إلى اللغة الإنجليزية",
+    "openMenu": "فتح قائمة التنقل",
+    "closeMenu": "إغلاق قائمة التنقل"
+  },
+  "hero": {
+    "badge": "متاح للفرص والمشاريع",
+    "greeting": "أهلاً، معاك",
+    "name": "فايز العامري",
+    "role": "مطور مواقع (Full-Stack)",
+    "bio": "طالب علوم حاسب ومطور مواقع، أهتم ببناء تجارب ويب سريعة ومتجاوبة بهندسة برمجية نظيفة. أحوّل الأفكار إلى تطبيقات عملية وموثوقة باستخدام تقنيات JavaScript الحديثة وReact وحلول الباك-إند.",
+    "primaryCta": "استعرض المشاريع",
+    "downloadCv": "تحميل السيرة الذاتية",
+    "secondaryCta": "تواصل معي",
+    "scrollHint": "اسحب للاستكشاف"
+  },
+  "skills": {
+    "eyebrow": "التقنيات والأدوات",
+    "title": "المهارات"
+  },
+  "projects": {
+    "eyebrow": "مشاريع مختارة",
+    "title": "أبرز المشاريع",
+    "subtitle": "مجموعة من أحدث أعمالي البرمجية، مرتبة تلقائياً من الأحدث.",
+    "githubButton": "قيت هوب",
+    "liveButton": "معاينة الموقع",
+    "emptyState": "لا توجد مشاريع مضافة حالياً. أضف مشاريعك في ملف src/data/projects.json لتظهر هنا تلقائياً.",
+    "emptyCategory": "لا توجد مشاريع في هذا التصنيف حالياً.",
+    "countLabel": "مشاريع",
+    "categories": {
+      "all": "الكل",
+      "web": "ويب",
+      "desktop": "تطبيقات سطح المكتب",
+      "cybersecurity": "أمن سيبراني",
+      "ai": "ذكاء اصطناعي"
+    }
+  },
+  "contact": {
+    "eyebrow": "حاب نتواصل؟",
+    "title": "حياك! هذي حساباتي للتواصل",
+    "subtitle": "يمكنك التواصل معي مباشرة عبر البريد الإلكتروني أو من خلال حساباتي على منصات التواصل الاجتماعي.",
+    "platformsTitle": "حساباتي ومنصاتي",
+    "platformsSubtitle": "تقدر ترسل لي عبر البريد الإلكتروني أو من خلال منصاتي",
+    "formTitle": "أرسل رسالة مباشرة",
+    "emailLabel": "بريدك الإلكتروني",
+    "emailPlaceholder": "name@example.com",
+    "messageLabel": "رسالتك",
+    "messagePlaceholder": "اكتب مايبدو في ذهنك هنا...",
+    "submitButton": "إرسال الرسالة",
+    "sendingButton": "جاري الإرسال...",
+    "successTitle": "تم إرسال رسالتك بنجاح!",
+    "successBody": "شكراً لتواصلك معي، سأرد عليك في أقرب وقت ممكن.",
+    "errorTitle": "تعذّر إرسال الرسالة",
+    "errorBody": "حدث خطأ أثناء الإرسال. يرجى المحاولة مجدداً أو مراسلتي مباشرة عبر البريد.",
+    "validationEmail": "يرجى إدخال بريد إلكتروني صحيح.",
+    "validationMessage": "يرجى كتابة رسالة لا تقل عن 10 أحرف."
+  },
+  "footer": {
+    "tagline": "سعيد بمرورك لمعرض أعمالي — أتنمى أنه نال على إعجابك!",
+    "rights": "جميع الحقوق محفوظة.",
+    "backToTop": "العودة للأعلى"
+  }
+}
