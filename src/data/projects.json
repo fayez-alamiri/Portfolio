@@ -61,6 +61,29 @@
       ],
       "githubUrl": "https://github.com/fayez-alamiri/uqu-student-management-system",
       "liveUrl": ""
+    },
+    {
+      "id": "proj-03",
+      "category": "web",
+      "title": {
+        "en": "React Blog Application",
+        "ar": "تطبيق مدونة تفاعلي بـ React"
+      },
+      "description": {
+        "en": "A single-page blog web application developed across five progressive stages using React. Supports full CRUD operations for posts, client-side routing with React Router, API requests via Axios with JSON Server, and centralized state management using Easy Peasy.",
+        "ar": "تطبيق مدونة ويب أحادي الصفحة (SPA) تم تطويره عبر خمس مراحل متدرجة باستخدام React. يدعم كامل عمليات إدارة التدوينات (CRUD)، والتنقل الديناميكي بين الصفحات عبر React Router، والتعامل مع الطلبات باستخدام Axios و JSON Server، مع إدارة مركزية لحالة التطبيق عبر Easy Peasy."
+      },
+      "image": "/images/projects/ReactJSBlogScreenshot.png",
+      "tags": [
+        "React",
+        "React Router",
+        "Axios",
+        "Easy Peasy",
+        "JSON Server",
+        "JavaScript"
+      ],
+      "githubUrl": "https://github.com/fayez-alamiri/react-blog-app",
+      "liveUrl": ""
     }
   ]
 }
